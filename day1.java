@@ -4,7 +4,7 @@ import java.io.FileReader;
 import java.io.IOException;
 import java.util.*;
 
-class AoCd1 {
+class day1 {
     public static void main(String[] args) throws IOException, FileNotFoundException {
         HashMap<Integer, Integer> map = new HashMap<>();
         BufferedReader br = new BufferedReader(new FileReader("src/input.txt"));
